@@ -1,8 +1,16 @@
-# DuckSend
+<p align="center">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="88" height="88" alt="DuckSend" />
+</p>
 
-**Tiếng Việt** | [English](README.en.md)
+<h1 align="center">DuckSend</h1>
 
-Ứng dụng chia sẻ tệp tốc độ cao phong cách tối giản (lấy cảm hứng từ AirDrop), hoạt động 2 chiều giữa **Android** và **Windows PC** trong mạng nội bộ — không cần tài khoản, không qua máy chủ trung gian.
+<p align="center">
+  <strong>Tiếng Việt</strong> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  Ứng dụng chia sẻ tệp tốc độ cao phong cách tối giản (lấy cảm hứng từ AirDrop), hoạt động 2 chiều giữa <strong>Android</strong> và <strong>Windows PC</strong> trong mạng nội bộ — không cần tài khoản, không qua máy chủ trung gian.
+</p>
 
 ## Tải về
 

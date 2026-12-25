@@ -1,8 +1,16 @@
-# DuckSend
+<p align="center">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="88" height="88" alt="DuckSend" />
+</p>
 
-**English** | [Tiếng Việt](README.md)
+<h1 align="center">DuckSend</h1>
 
-Minimalist, high-speed local file sharing app (inspired by AirDrop) for **Android** and **Windows PC** — works seamlessly over your local network with no account and no relay server.
+<p align="center">
+  <strong>English</strong> · <a href="README.md">Tiếng Việt</a>
+</p>
+
+<p align="center">
+  Minimalist, high-speed local file sharing app (inspired by AirDrop) for <strong>Android</strong> and <strong>Windows PC</strong> — works seamlessly over your local network with no account and no relay server.
+</p>
 
 ## Download
 
