@@ -1,5 +1,7 @@
 # DuckSend
 
+**Tiếng Việt** | [English](README.en.md)
+
 Ứng dụng chia sẻ tệp tốc độ cao phong cách tối giản (lấy cảm hứng từ AirDrop), hoạt động 2 chiều giữa **Android** và **Windows PC** trong mạng nội bộ — không cần tài khoản, không qua máy chủ trung gian.
 
 ## Tải về
