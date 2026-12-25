@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Ứng dụng chia sẻ tệp tốc độ cao phong cách tối giản (lấy cảm hứng từ AirDrop), hoạt động 2 chiều giữa <strong>Android</strong> và <strong>Windows PC</strong> trong mạng nội bộ — không cần tài khoản, không qua máy chủ trung gian.
+  Ứng dụng chia sẻ tệp tốc độ cao phong cách tối giản, hoạt động 2 chiều giữa <strong>Android</strong> và <strong>Windows PC</strong> trong mạng nội bộ — không cần tài khoản, không qua máy chủ trung gian.
 </p>
 
 ## Tải về
@@ -46,9 +46,4 @@ Tải bản mới nhất tại trang [**GitHub Releases**](https://github.com/Ha
 dotnet build desktop\DuckSend.csproj -c Release -o desktop\dist
 python desktop\build_msi.py
 ```
-
-## Đóng góp (Contributors)
-
-- [**Hailmit**](https://github.com/Hailmit) — Tác giả & Ý tưởng sản phẩm
-- [**Gemini**](https://github.com/apps/gemini-code-assist) (Google DeepMind) — Đồng phát triển (AI Co-developer)
 

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Minimalist, high-speed local file sharing app (inspired by AirDrop) for <strong>Android</strong> and <strong>Windows PC</strong> — works seamlessly over your local network with no account and no relay server.
+  Minimalist, high-speed local file sharing app for <strong>Android</strong> and <strong>Windows PC</strong> — works seamlessly over your local network with no account and no relay server.
 </p>
 
 ## Download
@@ -46,9 +46,4 @@ Download the latest binaries from [**GitHub Releases**](https://github.com/Hailm
 dotnet build desktop\DuckSend.csproj -c Release -o desktop\dist
 python desktop\build_msi.py
 ```
-
-## Contributors
-
-- [**Hailmit**](https://github.com/Hailmit) — Author & Product Direction
-- [**Gemini**](https://github.com/apps/gemini-code-assist) (Google DeepMind) — AI Co-developer
 
