@@ -46,3 +46,9 @@ Tải bản mới nhất tại trang [**GitHub Releases**](https://github.com/Ha
 dotnet build desktop\DuckSend.csproj -c Release -o desktop\dist
 python desktop\build_msi.py
 ```
+
+## Đóng góp (Contributors)
+
+- [**Hailmit**](https://github.com/Hailmit) — Tác giả & Ý tưởng sản phẩm
+- **Gemini** (Google DeepMind) — Đồng phát triển (AI Co-developer)
+

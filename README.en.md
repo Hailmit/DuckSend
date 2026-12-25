@@ -46,3 +46,9 @@ Download the latest binaries from [**GitHub Releases**](https://github.com/Hailm
 dotnet build desktop\DuckSend.csproj -c Release -o desktop\dist
 python desktop\build_msi.py
 ```
+
+## Contributors
+
+- [**Hailmit**](https://github.com/Hailmit) — Author & Product Direction
+- **Gemini** (Google DeepMind) — AI Co-developer
+
