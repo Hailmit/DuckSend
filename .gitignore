@@ -1,0 +1,31 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# Android Studio / IDE
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Signing keys (never commit)
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Windows Desktop build artifacts
+desktop/bin/
+desktop/obj/
+desktop/dist/
+*.pdb
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

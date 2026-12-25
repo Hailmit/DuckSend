@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Solid white silhouette for Android status bar notification -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67.5,37.5 L77.5,39.5 Q80.5,40.2 80.5,41.6 Q80.5,43.0 77.5,43.4 L67.5,44.0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,45 C46,51 39,52 31,47 C29,62 39,73 55,73 C68,73 74,65 73,57 C72,51 68,48 65,47 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,30 A11,11 0 1,1 58.99,30 Z" />
+</vector>

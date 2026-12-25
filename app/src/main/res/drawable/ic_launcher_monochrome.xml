@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome outline duck for Android 13+ Themed Icons -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69.5,38.5 L78.5,40.3 Q80.5,40.8 80.5,41.8 Q80.5,42.8 78.2,43.1 L69.5,43.6"
+        android:strokeWidth="3.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50,45 C46,51 39,52 31,47 C29,62 39,73 55,73 C68,73 74,65 73,57 C72,51 69,48.5 66.8,47.5 A11,11 0 1,0 50,45 Z"
+        android:strokeWidth="4.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62.5,37.5 A2.0,2.0 0 1,1 62.49,37.5 Z" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,58.5 Q53,64 60.5,58.5"
+        android:strokeWidth="3.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

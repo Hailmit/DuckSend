@@ -1,0 +1,36 @@
+# DuckSend
+
+Ứng dụng chia sẻ tệp tốc độ cao phong cách tối giản (lấy cảm hứng từ AirDrop), hoạt động 2 chiều giữa **Android** và **Windows PC** trong mạng nội bộ — không cần tài khoản, không qua máy chủ trung gian.
+
+## Tải về
+
+| Nền tảng | Tệp cài đặt | Dung lượng | Yêu cầu |
+| :--- | :--- | :---: | :--- |
+| **Android** | [`releases/DuckSend.apk`](releases/DuckSend.apk) | ~1.9 MB | Android 7.0 – 15+ |
+| **Windows (Cài đặt)** | [`releases/DuckSend-Setup.msi`](releases/DuckSend-Setup.msi) | ~176 KB | Windows 10 / 11 (64-bit) |
+| **Windows (Chạy ngay)** | [`releases/DuckSend.exe`](releases/DuckSend.exe) | ~77 KB | Windows 10 / 11 (64-bit) |
+
+## Tính năng chính
+
+- **Gửi nhanh 1 chạm (LAN / Wi-Fi):** Tự động tìm thiết bị xung quanh (Android ↔ Windows), hỗ trợ đa card mạng và Windows Mobile Hotspot.
+- **NFC & QR (Android ↔ Android):** Chạm lưng NFC hoặc quét mã QR để ghép nối nhanh; tự bật **Offline Hotspot** khi không có Wi-Fi.
+- **Bảo mật đầu-cuối:** Mã hóa **HTTPS / TLS 1.2–1.3** bằng chứng chỉ tự ký RSA-2048 sinh mới mỗi phiên + **SHA-256 Certificate Pinning** chống nghe lén/MITM + mã phiên 8 ký tự tự hủy sau 5 phút.
+- **Tốc độ cao & gọn nhẹ:** Tải song song 3 luồng (HTTP/1.1 Keep-Alive, buffer 256 KB), hỗ trợ Share trực tiếp trên Android và Kéo-Thả (Drag & Drop) trên Windows.
+- **Lưu tệp tự động:** Lưu vào `Download/DuckSend` (Android) và `Downloads\DuckSend` (Windows).
+
+## Cách dùng nhanh
+
+1. Mở **DuckSend** trên cả 2 thiết bị (cùng Wi-Fi / LAN, hoặc bật Offline Hotspot).
+2. Chọn tệp (hoặc **Share → DuckSend** trên Android / kéo thả trên Windows).
+3. Chạm vào tên thiết bị nhận (hoặc chạm NFC / quét QR trên Android) → bấm **Accept**.
+
+## Build từ mã nguồn
+
+```powershell
+# Android (JDK 17–25, Android SDK 35)
+.\gradlew.bat assembleRelease
+
+# Windows (.NET 8 SDK + Python 3.11)
+dotnet build desktop\DuckSend.csproj -c Release -o desktop\dist
+python desktop\build_msi.py
+```

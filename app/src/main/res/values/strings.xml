@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DuckSend</string>
+    <string name="hce_service_desc">DuckSend Tap-to-Share NFC</string>
+    <string name="hce_aid_group_desc">DuckSend Transfer Session</string>
+</resources>
