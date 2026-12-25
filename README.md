@@ -50,5 +50,5 @@ python desktop\build_msi.py
 ## Đóng góp (Contributors)
 
 - [**Hailmit**](https://github.com/Hailmit) — Tác giả & Ý tưởng sản phẩm
-- **Gemini** (Google DeepMind) — Đồng phát triển (AI Co-developer)
+- [**Gemini**](https://github.com/apps/gemini-code-assist) (Google DeepMind) — Đồng phát triển (AI Co-developer)
 
