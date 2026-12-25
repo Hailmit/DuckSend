@@ -6,11 +6,13 @@
 
 ## Tải về
 
+Tải bản mới nhất tại trang [**GitHub Releases**](https://github.com/Hailmit/DuckSend/releases/latest):
+
 | Nền tảng | Tệp cài đặt | Dung lượng | Yêu cầu |
 | :--- | :--- | :---: | :--- |
-| **Android** | [`releases/DuckSend.apk`](releases/DuckSend.apk) | ~1.9 MB | Android 7.0 – 15+ |
-| **Windows (Cài đặt)** | [`releases/DuckSend-Setup.msi`](releases/DuckSend-Setup.msi) | ~176 KB | Windows 10 / 11 (64-bit) |
-| **Windows (Chạy ngay)** | [`releases/DuckSend.exe`](releases/DuckSend.exe) | ~77 KB | Windows 10 / 11 (64-bit) |
+| **Android** | [`DuckSend.apk`](https://github.com/Hailmit/DuckSend/releases/latest/download/DuckSend.apk) | ~1.9 MB | Android 7.0 – 15+ |
+| **Windows (Cài đặt)** | [`DuckSend-Setup.msi`](https://github.com/Hailmit/DuckSend/releases/latest/download/DuckSend-Setup.msi) | ~176 KB | Windows 10 / 11 (64-bit) |
+| **Windows (Chạy ngay)** | [`DuckSend.exe`](https://github.com/Hailmit/DuckSend/releases/latest/download/DuckSend.exe) | ~77 KB | Windows 10 / 11 (64-bit) |
 
 ## Tính năng chính
 

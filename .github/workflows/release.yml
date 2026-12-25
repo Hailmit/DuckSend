@@ -1,0 +1,26 @@
+name: Publish Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            releases/DuckSend.apk \
+            releases/DuckSend-Setup.msi \
+            releases/DuckSend.exe \
+            --title "DuckSend ${GITHUB_REF_NAME}" \
+            --notes "DuckSend ${GITHUB_REF_NAME} — Minimalist local file sharing for Android & Windows with HTTPS/TLS 1.2–1.3 + SHA-256 Certificate Pinning."

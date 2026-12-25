@@ -6,11 +6,13 @@ Minimalist, high-speed local file sharing app (inspired by AirDrop) for **Androi
 
 ## Download
 
+Download the latest binaries from [**GitHub Releases**](https://github.com/Hailmit/DuckSend/releases/latest):
+
 | Platform | File | Size | Requirements |
 | :--- | :--- | :---: | :--- |
-| **Android** | [`releases/DuckSend.apk`](releases/DuckSend.apk) | ~1.9 MB | Android 7.0 – 15+ |
-| **Windows (Installer)** | [`releases/DuckSend-Setup.msi`](releases/DuckSend-Setup.msi) | ~176 KB | Windows 10 / 11 (64-bit) |
-| **Windows (Portable)** | [`releases/DuckSend.exe`](releases/DuckSend.exe) | ~77 KB | Windows 10 / 11 (64-bit) |
+| **Android** | [`DuckSend.apk`](https://github.com/Hailmit/DuckSend/releases/latest/download/DuckSend.apk) | ~1.9 MB | Android 7.0 – 15+ |
+| **Windows (Installer)** | [`DuckSend-Setup.msi`](https://github.com/Hailmit/DuckSend/releases/latest/download/DuckSend-Setup.msi) | ~176 KB | Windows 10 / 11 (64-bit) |
+| **Windows (Portable)** | [`DuckSend.exe`](https://github.com/Hailmit/DuckSend/releases/latest/download/DuckSend.exe) | ~77 KB | Windows 10 / 11 (64-bit) |
 
 ## Key Features
 
